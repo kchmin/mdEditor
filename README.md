@@ -1,4 +1,4 @@
-# mdEditor..
+# mdEditor
 
 Tauri 2 기반의 단일 실행 파일(exe) 마크다운/HTML 에디터.
 
